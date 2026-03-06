@@ -15,4 +15,6 @@ jobs:
         run: |
           dotnet --list-sdks
           dotnet tool restore
+          echo "VCPKG_DEFAULT_BINARY_CACHE: $env:VCPKG_DEFAULT_BINARY_CACHE"
+          echo "VCPKG_BINARY_SOURCES: $env:VCPKG_BINARY_SOURCES"
 
